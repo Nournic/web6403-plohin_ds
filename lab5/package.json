@@ -1,0 +1,19 @@
+{
+  "name": "nour-portfolio-lab5",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "mock-json-server": "1.3.6"
+  },
+  "overrides": {
+    "mock-json-server": {
+      "chokidar": "^4.0.3",
+      "ejs": "^3.1.10",
+      "yargs": "^17.7.2"
+    }
+  }
+}

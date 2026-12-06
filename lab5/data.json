@@ -1,0 +1,173 @@
+{
+  "/api/skills": {
+    "get": {
+      "data": [
+        {
+          "name": "Основа",
+          "skills": [
+            {
+              "name": "Java 17 / 21",
+              "experience": "3 года",
+              "usedIn": "во всех проектах",
+              "level": 4,
+              "primary": true
+            },
+            {
+              "name": "Spring Boot",
+              "experience": "1,5 года",
+              "usedIn": "во всех проектах",
+              "level": 3
+            },
+            {
+              "name": "Spring Security",
+              "experience": "полгода",
+              "usedIn": [
+                {
+                  "id": "ledger",
+                  "name": "Ledger"
+                }
+              ],
+              "level": 2
+            },
+            {
+              "name": "Hibernate / JPA",
+              "experience": "1 год",
+              "usedIn": [
+                {
+                  "id": "ledger",
+                  "name": "Ledger"
+                },
+                {
+                  "id": "beacon",
+                  "name": "Beacon"
+                }
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "name": "Данные",
+          "skills": [
+            {
+              "name": "PostgreSQL",
+              "experience": "2 года",
+              "usedIn": [
+                {
+                  "id": "ledger",
+                  "name": "Ledger"
+                },
+                {
+                  "id": "beacon",
+                  "name": "Beacon"
+                }
+              ],
+              "level": 3
+            },
+            {
+              "name": "Redis",
+              "experience": "пробовал",
+              "usedIn": [
+                {
+                  "id": "shorty",
+                  "name": "Shorty"
+                }
+              ],
+              "level": 2
+            }
+          ]
+        },
+        {
+          "name": "Очереди сообщений",
+          "skills": [
+            {
+              "name": "Kafka",
+              "experience": "пробовал",
+              "usedIn": [
+                {
+                  "id": "orbit",
+                  "name": "Orbit"
+                }
+              ],
+              "level": 2
+            },
+            {
+              "name": "RabbitMQ",
+              "experience": "знакомство",
+              "usedIn": "учебные задачи",
+              "level": 1
+            }
+          ]
+        },
+        {
+          "name": "Инфраструктура",
+          "skills": [
+            {
+              "name": "Docker / Compose",
+              "experience": "1 год",
+              "usedIn": [
+                {
+                  "id": "orbit",
+                  "name": "Orbit"
+                },
+                {
+                  "id": "pyramid",
+                  "name": "Pyramid"
+                }
+              ],
+              "level": 3
+            },
+            {
+              "name": "Kubernetes",
+              "experience": "знакомство",
+              "usedIn": "учебные задачи",
+              "level": 1
+            },
+            {
+              "name": "Git, GitHub Actions",
+              "experience": "2 года",
+              "usedIn": "во всех проектах",
+              "level": 3
+            }
+          ]
+        },
+        {
+          "name": "Тесты",
+          "skills": [
+            {
+              "name": "JUnit 5, Mockito",
+              "experience": "1 год",
+              "usedIn": [
+                {
+                  "id": "ledger",
+                  "name": "Ledger"
+                },
+                {
+                  "id": "shorty",
+                  "name": "Shorty"
+                }
+              ],
+              "level": 3
+            },
+            {
+              "name": "Testcontainers",
+              "experience": "полгода",
+              "usedIn": [
+                {
+                  "id": "ledger",
+                  "name": "Ledger"
+                }
+              ],
+              "level": 2
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "/api/contact": {
+    "post": {
+      "ok": true
+    }
+  }
+}
